@@ -177,8 +177,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gitlab.gnome.org/msduman/MeshMC/-/releases/13.1/downloads/meshmc-13.1.tar.xz",
-                    "sha256": "44781711bc2cc64026e67926b0db8fa4ac9d1d10542a03ebfc5e5bda78aa53ef",
+                    "url": "https://gitlab.gnome.org/msduman/MeshMC/-/releases/14.0/downloads/meshmc-14.0.tar.xz",
+                    "sha256": "5114b06e4492aff803d422d0655194e9ca30ce234cb87573d7721b19a77a63b9",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://gitlab.gnome.org/api/v4/projects/msduman%2FMeshMC/releases/permalink/latest",
